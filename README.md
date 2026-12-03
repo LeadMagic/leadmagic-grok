@@ -6,7 +6,7 @@ Official LeadMagic plugin for **Grok** and **Grok Build**. Connect your agent to
 
 Published by LeadMagic Corporation.
 
-[LeadMagic](https://leadmagic.io) · [MCP setup](https://leadmagic.io/docs/mcp/setup) · [Pricing](https://leadmagic.io/pricing)
+[LeadMagic](https://leadmagic.io) · [MCP setup](https://leadmagic.io/docs/mcp/setup#grok) · [Pricing](https://leadmagic.io/pricing)
 
 This is licensed contact and company intelligence — the same class of product as enterprise GTM data platforms. It is **not** a scraper. Hosted MCP is OAuth only (no API key in this plugin).
 
@@ -16,13 +16,17 @@ This is licensed contact and company intelligence — the same class of product 
 
 1. Open [grok.com/connectors](https://grok.com/connectors) and choose **Custom**.
 2. Enter `https://mcp.leadmagic.io/mcp`.
-3. Complete the browser OAuth sign-in with your LeadMagic account (Google or email — the same account as [app.leadmagic.io](https://app.leadmagic.io)). There is no API key to paste.
+3. Complete the browser OAuth sign-in with your LeadMagic account.
+
+On Grok Business and Enterprise, a workspace administrator adds the connector first. [Grok connector settings](https://docs.grok.com/grok/connectors)
 
 ### Grok Build CLI
 
 ```bash
 grok mcp add --transport http leadmagic https://mcp.leadmagic.io/mcp
 ```
+
+In a Grok Build session, open `/mcps`, select `leadmagic`, and press `i` to authenticate. [Grok Build MCP setup](https://docs.grok.com/build/features/mcp-servers)
 
 ### Cursor
 
@@ -49,13 +53,11 @@ Details: [LeadMagic MCP authentication](https://leadmagic.io/docs/mcp/authentica
 
 ## Testing
 
-**Locally:** point any MCP client (Cursor, Grok Build CLI, or `npx @modelcontextprotocol/inspector`) at `https://mcp.leadmagic.io/mcp` and complete the OAuth flow. Run a people or company search and confirm results return.
-
-**In-app:** connect the MCP in [grok.com/connectors](https://grok.com/connectors) or Cursor, then ask: *"Use LeadMagic to find the work email for a decision-maker at gong.io"* or *"Search LeadMagic for account executives at Series B SaaS companies in Austin."*
+After connecting in Grok or Grok Build, ask for your LeadMagic credit balance. The free check verifies that the client can reach the server and that you signed in to the intended workspace. For sign-in or connection errors, follow the [MCP troubleshooting guide](https://leadmagic.io/docs/mcp/troubleshooting).
 
 ## xAI plugin catalog
 
-The plugin follows the layout the [xai-org/plugin-marketplace](https://github.com/xai-org/plugin-marketplace) indexer reads: `.grok-plugin/plugin.json` for the manifest, `.mcp.json` for the hosted MCP server, and `skills/`. The catalog entry itself lives only in xai-org's `.grok-plugin/marketplace.json`; [`docs/xai-catalog-entry.example.json`](docs/xai-catalog-entry.example.json) is the entry to append there, with `sha` set to the 40-character SHA of the `leadmagic-grok` commit being submitted.
+The plugin follows the layout the [xai-org/plugin-marketplace](https://github.com/xai-org/plugin-marketplace) indexer reads: `.grok-plugin/plugin.json` for the manifest, `.mcp.json` for the hosted MCP server, and `skills/`. The catalog entry itself lives only in xai-org's `.grok-plugin/marketplace.json`; [`docs/xai-catalog-entry.example.json`](docs/xai-catalog-entry.example.json) is the entry to append there, with `sha` set to the full 40-character commit SHA being submitted. For a catalog update, follow the marketplace’s index-generation and validation steps. [xAI catalog update instructions](https://github.com/xai-org/plugin-marketplace#add-or-update-a-plugin)
 
 ## License
 
