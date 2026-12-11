@@ -1,7 +1,7 @@
 {
 	"name": "leadmagic",
-	"version": "1.0.6",
-	"description": "Official LeadMagic plugin for Grok and Grok Build with hosted MCP tools. Search people, companies, and jobs; find and validate work emails; look up professional mobile numbers. Sign in with your LeadMagic account on first connect; no API key needed.",
+	"version": "1.0.7",
+	"description": "Official LeadMagic plugin for Grok and Grok Build with hosted MCP tools. Search people, companies, and jobs; find and validate work emails; look up professional mobile numbers; inspect and enrich LeadMagic Tables. Sign in with your LeadMagic account and select your workspace on first connect; no API key needed.",
 	"author": {
 		"name": "LeadMagic Corporation",
 		"email": "plugins@leadmagic.io",
