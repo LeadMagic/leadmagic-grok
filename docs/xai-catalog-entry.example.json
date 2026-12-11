@@ -9,5 +9,5 @@
 	},
 	"homepage": "https://leadmagic.io/docs/mcp/introduction",
 	"keywords": ["leadmagic", "leadmagic mcp", "leadmagic email finder", "leadmagic enrichment"],
-	"domains": ["leadmagic.io", "app.leadmagic.io", "mcp.leadmagic.io", "api.leadmagic.io"]
+	"domains": ["leadmagic.io", "app.leadmagic.io", "mcp.leadmagic.io", "clerk.leadmagic.io", "api.leadmagic.io"]
 }

@@ -34,9 +34,9 @@ Use the dedicated [LeadMagic Cursor plugin](https://github.com/LeadMagic/leadmag
 
 ## Sign in
 
-Hosted MCP is `https://mcp.leadmagic.io/mcp`. Your client starts OAuth and opens the browser. Sign in with the LeadMagic workspace you already use. Do not add `X-API-Key` or other headers to any MCP config.
+Hosted MCP is `https://mcp.leadmagic.io/mcp`. Your client starts OAuth (`mcp_all` and `user:org:read` scopes) and opens the browser. Sign in to LeadMagic, select the workspace you want to connect on the consent screen, and click **Allow**. Do not add `X-API-Key` or other headers to any MCP config.
 
-If the browser stops on LeadMagic sign-in, finish it, then return to your client. Reconnect from MCP settings if tools still return `401`.
+If an existing connection returns `401` or asks you to choose a workspace, disconnect and reconnect LeadMagic in your client's MCP settings to grant workspace access.
 
 Details: [LeadMagic MCP authentication](https://leadmagic.io/docs/mcp/authentication)
 
