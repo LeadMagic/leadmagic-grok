@@ -2,7 +2,7 @@
 
 <img src="assets/logo.svg" width="64" height="64" alt="LeadMagic logo">
 
-Official LeadMagic plugin for **Grok** and **Grok Build**. Connect your agent to LeadMagic's hosted MCP for B2B research: **search** people, companies, and jobs; **find** and **validate** work emails; look up **professional mobile** numbers.
+Official LeadMagic plugin for **Grok** and **Grok Build**. Connect your agent to LeadMagic's hosted MCP for B2B research: **search** people, companies, and jobs; **find** and **validate** work emails; look up **professional mobile** numbers; inspect and enrich **LeadMagic Tables**.
 
 Published by LeadMagic Corporation.
 
@@ -50,6 +50,7 @@ Details: [LeadMagic MCP authentication](https://leadmagic.io/docs/mcp/authentica
 | `validate-work-email` | Email validation and deliverability |
 | `find-mobile` | Professional mobile number lookup |
 | `prospect-list-qc` | List cleanup and quality review |
+| `leadmagic-tables` | Build, inspect, clean, and enrich LeadMagic Tables |
 
 ## Testing
 
