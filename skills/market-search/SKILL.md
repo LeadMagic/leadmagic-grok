@@ -11,7 +11,9 @@ Front-door skill for **search**. Prefer hosted MCP. Licensed B2B coverage, not s
 1. Confirm entity (people, companies, or jobs), filters, row limit, and credit authorization. Prefer `company_domain` when you have it.
 2. Call `check_credit_balance` and `preview_cost` when available. Search and enrichment can be **separate entitlements**; report a 402 honestly.
 3. Route from the live schema:
-   - People at a company → `search_people`
+   - One specific role holder at a company → `find_people_by_role` (report a miss; do not fall back to `search_people`)
+   - Executive / leadership set at a company → `find_decision_makers`
+   - Broad people lists at a company → `search_people`
    - Companies → `search_companies`
    - Open roles → `find_jobs` or `search_jobs`
 4. Page with cursor fields. Do not mix a cursor with a nonzero offset. Stop at the requested count, exhausted results, or budget.

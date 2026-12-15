@@ -1,6 +1,6 @@
 {
 	"name": "leadmagic",
-	"description": "LeadMagic B2B data integration (hosted MCP server + skills). Search people, companies, and jobs; find and validate work emails; look up professional mobile numbers; research accounts. Sign in with your LeadMagic account; no API key needed.",
+	"description": "LeadMagic B2B data integration (hosted MCP server + skills). Search people, companies, and jobs; find and validate work emails; look up professional mobile numbers; research accounts; inspect and enrich LeadMagic Tables. Sign in with your LeadMagic account and select your workspace on first connect; no API key needed.",
 	"category": "productivity",
 	"source": {
 		"source": "url",
